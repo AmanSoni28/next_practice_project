@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Here we ceater full stack Next project 
 
-## Getting Started
+# notes : https://drive.google.com/file/d/1Ddpxt6odv3M7xwQfrQk6qzXBmMLigfjd/view
 
-First, run the development server:
+# Page (59-89)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+<------------------Notes--------------------->
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+page (59-61) : model/user.model.ts
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+page (62-69) : lib/db.ts and types.d.ts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+create model/user.model.ts
 
-## Learn More
+create api/auth/register
 
-To learn more about Next.js, take a look at the following resources:
+page (70-89) : api/auth/[...nextauth]/route.ts -> lib/auth.ts -> next-auth.d.ts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+after that create register and login page 
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+then create 'app/edit' page 
+then create lib/cloudinary.ts
+them create api/edit 
+then create api/user
+then create context/UserContext.tsx
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Note: session have the data from NextAuth when user login
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+
+
+
+
+
+
+
+
+<---------------Extras---------------->
+link of NextAuth : https://next-auth.js.org/getting-started/example
+
+
